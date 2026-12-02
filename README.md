@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://orbty.com.br/">
-    <img src="./ORBTY logotipo color 300 (2).png" alt="ORBTY Geosolutions" width="320" />
+    <img src="./ORBTY logotipo negativo 300.png" alt="ORBTY Geosolutions" width="320" />
   </a>
 
   <h3>Monitoramento de Águas e Inteligência Ambiental por Satélite</h3>
